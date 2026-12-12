@@ -18,6 +18,6 @@ spec:
       containers:
       - name: wil-playground
         # switch v1 <-> v2 here and push: Argo CD redeploys it
-        image: wil42/playground:v2
+        image: wil42/playground:v1
         ports:
         - containerPort: 8888
